@@ -1,0 +1,53 @@
+// Main Colors — light palette matching LinkedIn banner
+$primary-color: #4E7A5A;   // forest green (links, tags, buttons)
+$secondary-color: #A9BAC6; // mountain blue-gray
+$highlight: #E8CF96;       // sun gold
+$text: #2F3E35;            // dark green-charcoal (main text)
+$gray-blue: #6B7F8C;
+$white: #ffffff;
+$light-white: #34483B;     // header text + divider line
+$black: #F3E8CC;           // header and card background (cream)
+$lighten-black: #E9DEC2;
+$blue-black: #FAF6EC;      // page background (light cream)
+$blue-darken: #EFE6D0;
+$green-darken: #DDE8D5;
+$danger: #e02f40;
+$success: #34a74e;
+
+// Background Colors
+$background: $blue-black;
+
+// Body Color
+$body-color: $text;
+
+// Headings
+$heading-font-color: #2F3E35;
+
+// Links
+$link-color: $primary-color;
+$link-color-hover: darken($link-color, 10%);
+
+// Button
+$button-color: $white;
+$button-background-color: $primary-color;
+
+// Border
+$border-color: #DCCFAE;
+
+/* syntax highlighting (base16) */
+$base00: #263238 !default;
+$base01: #2e3c43 !default;
+$base02: #314549 !default;
+$base03: #546e7a !default;
+$base04: #b2ccd6 !default;
+$base05: #eeffff !default;
+$base06: #eeffff !default;
+$base07: #ffffff !default;
+$base08: #f07178 !default;
+$base09: #f78c6c !default;
+$base0a: #ffcb6b !default;
+$base0b: #c3e88d !default;
+$base0c: #89ddff !default;
+$base0d: #82aaff !default;
+$base0e: #c792ea !default;
+$base0f: #ff5370 !default;
