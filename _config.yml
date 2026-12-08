@@ -17,13 +17,13 @@ url: "" # the base hostname & protocol for your site, e.g. http://example.com
 # About Section
 subtitle: Data Analytics <span style="color:#f58506"> Portfolio </span>
 location: "Seattle, WA, United States"
-#resume_url:
+resume_url:
 avatar_image: /img/profile.jpg
 
 #-------------------------------
 # Contact links
 linkedln: "https://www.linkedin.com/in/arailym-amir/" # Add your linkedln handle
-#github: "https://github.com/arailym-amir"  # Add your github handle
+github: "https://github.com/arailym-amir"  # Add your github handle
 
 paginate: 6
 paginate_path: "/page/:num"
