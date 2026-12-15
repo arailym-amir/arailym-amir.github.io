@@ -24,6 +24,7 @@ avatar_image: /img/profile.jpg
 # Contact links
 linkedln: "https://www.linkedin.com/in/arailym-amir/" # Add your linkedln handle
 github: "https://github.com/arailym-amir"  # Add your github handle
+email: "arailym.amir.rose@gmail.com"
 
 paginate: 6
 paginate_path: "/page/:num"
