@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Did the Delivery Club Deliver? Mailer Campaign A/B Test
-image: "delivery-club-dashboard.png"
+image: "delivery-club-banner.png"
 tags: [SQL, Python, A/B Testing, Chi-Square, Excel, Tableau]
 ---
 
