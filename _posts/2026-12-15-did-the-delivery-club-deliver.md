@@ -8,6 +8,7 @@ tags: [SQL, Python, A/B Testing, Chi-Square, Excel, Tableau]
 A grocery store launched a $100/year Delivery Club and promoted it with two mailers, a basic and a premium one, plus a control group that got nothing. I analyzed whether the mailers worked, whether the premium mailer was worth its extra cost, and which customers the store should target next time.
 
 🔗 [Interactive Tableau dashboard](https://public.tableau.com/app/profile/arailym.amir5535/viz/DidtheDeliveryClubDeliver/DeliveryClubDashboard) · [GitHub repository (SQL, Python, Excel)](https://github.com/arailym-amir/delivery-club-analysis)
+![Delivery Club dashboard](/img/delivery-club-dashboard.png)
 
 ---
 
