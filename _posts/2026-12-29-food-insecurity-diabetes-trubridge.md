@@ -8,6 +8,11 @@ tags: [Python, Statistics, Healthcare Analytics, Correlation, Data Visualization
 For the TruBridge Healthcare Data Analytics Externship, I analyzed whether food insecurity lines up with adult diabetes across 3,144 U.S. counties. In the most food-insecure counties, about 14 in 100 adults have diabetes, compared with about 9 in 100 in the least food-insecure: a strong, steady pattern, though not proof of cause.
 
 🔗 [Practitioner brief](https://arailym-food-diabetes-brief.netlify.app) · [Slide deck](https://gamma.app/docs/Counties-where-more-people-struggle-to-afford-enough-food-have-hi-bky8xswngcg7nsx) · [Video presentation](https://www.loom.com/share/9bde81c758d4400eba5ec5ba149541ac) · [GitHub repository (Python, notebooks, data)](https://github.com/arailym-amir/trubridge-food-insecurity-diabetes)
+
+### 🎥 Watch my 4-minute presentation
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; margin-bottom: 1.5em;"><iframe src="https://www.loom.com/embed/9bde81c758d4400eba5ec5ba149541ac?hide_owner=true&hide_share=true&hide_title=true" frameborder="0" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border-radius: 8px;"></iframe></div>
+
 ![Diabetes rises step by step as county food insecurity rises](/img/trubridge-groups.png)
 
 ---
